@@ -17,7 +17,7 @@ export default function Home() {
       {/* 3. 内容层 */}
       <div className="z-10 max-w-5xl w-full text-center">
         <section>
-          <h1 className="text-6xl font-bold mb-4 text-slate-900 tracking-tight animate-pulse">你好，我是 孙艺玮 👋</h1>
+          <h1 className="text-6xl font-bold mb-4 text-slate-900 tracking-tight animate-pulse">你好，我是 syw 👋</h1>
           <p className="text-xl text-slate-700 mb-8 font-medium">
             大一学生 / C++ 学习者 / 正在探索前端开发
           </p>
